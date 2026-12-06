@@ -16,7 +16,7 @@
 [![Local First](https://img.shields.io/badge/Privacy-100%25%20Local--First-10B981?style=flat-square)](#隐私与安全架构)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-[核心特性](#-核心设计理念) · [界面预览](#-界面实拍) · [功能矩阵](#-功能模块全景) · [快速开始](#-快速开始) · [隐私架构](#-隐私与安全架构) · [下载安装包](https://github.com/nans94759-sketch/stillwater-deck/releases/latest)
+[为什么做止水台](#-为什么做止水台) · [AI 能力](#-ai-原生能力全景) · [界面预览](#-界面实拍) · [功能矩阵](#-功能模块全景) · [快速开始](#-快速开始) · [隐私架构](#-隐私与安全架构) · [下载安装包](https://github.com/nans94759-sketch/stillwater-deck/releases/latest)
 
 <br/>
 
@@ -36,6 +36,35 @@
 - **默认零静默扫描（Opt-In Only）**：全新安装首次打开**不会**偷读你的书签、目录、GitHub 或凭证。所有本地扫描能力拆分为 **8 项独立授权开关**，按需勾选才接入。
 - **原生 macOS 桌面应用 + 无缝 Web 模式**：基于 Tauri v2 + 内嵌 Node Sidecar 打包为独立 `.dmg`（~42 MB），支持原生菜单栏托盘与透明毛玻璃标题栏，也支持源码一键启动浏览器版本。
 - **AI & MCP 原生工作台**：内置跨客户端 MCP 配置同步、本地混合 RAG 检索（FTS5 + 向量）、AI 参谋（`⌘J`）与只读/受控 MCP Server 协议接口。
+
+---
+
+## 🤖 AI 原生能力全景
+
+止水台内置了完整、可控、**零后台静默扣费**的本地 AI 工作流引擎，覆盖日常问答决策、知识库检索、批量资产整理与多端 Agent 双向打通：
+
+| AI 能力 | 核心机制与亮点 |
+| :--- | :--- |
+| **全局 AI 参谋（`⌘J`）** | 跨 12 个工作台板块按域检索与流式对话，支持 `@专家` 召唤、内联 `[1]` `[2]` 原文溯源跳转、以及一键将 AI 建议转化为**任务 / 备忘录 / 长期记忆**；对话上下文自动执行密钥脱敏 |
+| **专家智库本地混合 RAG & 阅读器** | 内置 `SQLite FTS5 + bge-m3` 离线混合向量检索，支持跨百篇文章「向 TA 提问」、全屏阅读批注、以及单篇 **AI 划重点 / AI 概括 / 问这篇** |
+| **一键 AI 智能整理（Dry-Run 预览）** | 覆盖本机软件、网址书签、AI Skills、MCP 与视频收藏；执行前先展示**待处理数、分批请求数与预估 Token**，生成完整提案后再由用户确认应用 |
+| **按需 AI 简报与复盘** | 首页「今日 AI 参谋简报」、每日 RSS 晨报摘要、每周工作总结与本地财务建议，全部遵循**手动触发**原则，绝不后台偷跑流量与费用 |
+| **多模型与本地 Ollama 无缝切换** | 支持 DeepSeek、OpenAI、Gemini、自定义 OpenAI 兼容端点及免 API Key 的本地 Ollama；API Key 仅保存在本机 `0600` 权限独立文件中 |
+| **多 Agent 雷达与双向 MCP Hub** | 统一读取 Antigravity、Codex、Claude Code、Cursor 等本地会话目录，并自带只读/受控写入的本地 MCP Server，让外部 AI 客户端安全读取你的工作台 |
+
+### AI 功能实拍
+
+| 🧠 全局 AI 参谋（跨板块溯源 + 一键转任务） | 📖 全屏阅读器（划线批注 + AI 划重点 / 概括 / 提问） |
+| :---: | :---: |
+| <img src="docs/screenshots/16-ai-assistant.png" alt="Global AI Assistant Drawer" width="100%" /> | <img src="docs/screenshots/17-expert-reader.png" alt="Full-Screen Reader with AI Controls" width="100%" /> |
+
+| 🔍 专家智库（本地混合 RAG 跨篇提问与原文引用） | ✨ AI 智能分类（Dry-Run 批量预算预览与确认） |
+| :---: | :---: |
+| <img src="docs/screenshots/18-expert-ask.png" alt="Expert Ask Hybrid RAG" width="100%" /> | <img src="docs/screenshots/19-ai-organize.png" alt="AI Batch Organize Dry-Run Modal" width="100%" /> |
+
+| 🔑 多模型接入（DeepSeek / OpenAI / 本地 Ollama） | 🤖 Agent 来源配置（多 AI 客户端会话目录适配） |
+| :---: | :---: |
+| <img src="docs/screenshots/20-ai-models.png" alt="AI Model Provider Configuration" width="100%" /> | <img src="docs/screenshots/21-agent-sources.png" alt="Agent Sources Adapter Settings" width="100%" /> |
 
 ---
 
