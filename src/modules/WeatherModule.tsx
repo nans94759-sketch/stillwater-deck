@@ -357,7 +357,7 @@ export function WeatherModule({
             ariaLabel="搜索全球城市并加入关注列表"
             value={searchQuery}
             onChange={setSearchQuery}
-            placeholder="搜索全国省市县区或全球城市（如：西安、厦门、大理、Tokyo、London）..."
+            placeholder="搜索全球任意城市或地区（如：成都、东京、Singapore、London）..."
             className="flex-1 min-w-[220px] max-w-md"
           />
           <Button type="submit" variant="secondary" disabled={searching || !searchQuery.trim()}>

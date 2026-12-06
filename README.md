@@ -47,17 +47,17 @@
 | :---: | :---: |
 | <img src="docs/screenshots/02-overview-light.png" alt="Overview Light Mode" width="100%" /> | <img src="docs/screenshots/03-overview-dark.png" alt="Overview Dark Mode" width="100%" /> |
 
-### 首次启动授权引导 · 全国/全球城市气象 · 细粒度隐私控制台
+### 首次启动授权引导 · 全球城市气象 · 细粒度隐私控制台
 
 <details open>
-<summary><b>1. 首次启动：最小授权引导 &amp; 全国 34 省市 / 全球城市实时检索</b></summary>
+<summary><b>1. 首次启动：最小授权引导 &amp; 全球城市实时检索</b></summary>
 <br/>
-<p>拒绝“一打开就满屏扫数据”。首次启动直接展示 8 项本地读取授权开关（明确标注低敏感 / 含本地账号配置），并内置中国 34 个省级行政区与全球主要城市目录 + Open-Meteo 实时地理编码，支持一键快捷切换或搜索任意区县与海外城市。</p>
+<p>拒绝“一打开就满屏扫数据”。首次启动直接展示 8 项本地读取授权开关（明确标注低敏感 / 含本地账号配置），内置全球主要城市目录并结合 Open-Meteo 实时地理编码，支持一键快捷切换或中英文搜索全球任意城市与地区。</p>
 <img src="docs/screenshots/01-onboarding.png" alt="First Run Onboarding Modal" width="100%" />
 </details>
 
 <details open>
-<summary><b>2. 天气与环境监测（Open-Meteo + 中央气象台 + wttr.in 三层容灾）</b></summary>
+<summary><b>2. 天气与环境监测（Open-Meteo 等多源气象容灾）</b></summary>
 <br/>
 <p>免 API Key 实时获取体感温度、湿度、风速、穿衣/出行建议、US/EU AQI 污染指数、PM2.5/PM10/O₃/NO₂/SO₂/UV 指标、12 小时曲线与 7 日预报，并集成 Windy 交互雷达。</p>
 <img src="docs/screenshots/04-weather.png" alt="Weather & Air Quality Module" width="100%" />
