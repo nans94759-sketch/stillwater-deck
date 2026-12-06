@@ -50,25 +50,53 @@
 ### 首次启动授权引导 · 全球城市气象 · 细粒度隐私控制台
 
 <details open>
-<summary><b>1. 首次启动：最小授权引导 &amp; 全球城市实时检索</b></summary>
+<summary><b>首次启动：最小授权引导 &amp; 全球城市实时检索</b></summary>
 <br/>
 <p>拒绝“一打开就满屏扫数据”。首次启动直接展示 8 项本地读取授权开关（明确标注低敏感 / 含本地账号配置），内置全球主要城市目录并结合 Open-Meteo 实时地理编码，支持一键快捷切换或中英文搜索全球任意城市与地区。</p>
 <img src="docs/screenshots/01-onboarding.png" alt="First Run Onboarding Modal" width="100%" />
 </details>
 
-<details open>
-<summary><b>2. 天气与环境监测（Open-Meteo 等多源气象容灾）</b></summary>
-<br/>
-<p>免 API Key 实时获取体感温度、湿度、风速、穿衣/出行建议、US/EU AQI 污染指数、PM2.5/PM10/O₃/NO₂/SO₂/UV 指标、12 小时曲线与 7 日预报，并集成 Windy 交互雷达。</p>
-<img src="docs/screenshots/04-weather.png" alt="Weather & Air Quality Module" width="100%" />
-</details>
+| 🌤️ 天气与环境监测（多源容灾 + AQI） | 🔒 工作台设置（8 项本地权限随时启停） |
+| :---: | :---: |
+| <img src="docs/screenshots/04-weather.png" alt="Weather & Air Quality Module" width="100%" /> | <img src="docs/screenshots/05-privacy-settings.png" alt="Privacy & Scan Authorization Settings" width="100%" /> |
+
+### AI 生态中枢：API 中转站比价 · MCP 接口中心 · 技能中心 · 外部 AI 接入
 
 <details open>
-<summary><b>3. 工作台设置：随时启停 8 项本机扫描权限</b></summary>
+<summary><b>一站打通模型成本、跨客户端 MCP 配置与本地 Skills 资产</b></summary>
 <br/>
-<p>关闭任意授权项后，对应模块立即停止扫描并清空视图态缓存，手动录入的条目依然安全保留。</p>
-<img src="docs/screenshots/05-privacy-settings.png" alt="Privacy & Scan Authorization Settings" width="100%" />
+
+| 💰 中转站与模型比价（支持分组倍率与别名还原） | 🔌 MCP 接口中心（7 大 AI 客户端配置一键同步） |
+| :---: | :---: |
+| <img src="docs/screenshots/06-relays.png" alt="API Relay Monitor & Pricing" width="100%" /> | <img src="docs/screenshots/07-mcp-hub.png" alt="MCP Hub Across Clients" width="100%" /> |
+
+| ✨ 本地技能中心（跨目录聚合 `SKILL.md`） | 🛡️ 外部 AI 接入（模块级只读授权与本地 MCP） |
+| :---: | :---: |
+| <img src="docs/screenshots/08-skills.png" alt="Local AI Skills Center" width="100%" /> | <img src="docs/screenshots/15-ai-access.png" alt="External AI MCP Access" width="100%" /> |
+
 </details>
+
+### 知识与效率：专家智库本地 RAG · 任务看板 · 项目进度 · 方法论与 SOP
+
+<details open>
+<summary><b>从个人知识向量库到任务、里程碑与可执行工作流闭环</b></summary>
+<br/>
+
+| 🧠 专家智库（本地 `bge-m3` 混合 RAG + 全屏批注） | ✅ 任务看板（四象限优先级与三列拖拽流转） |
+| :---: | :---: |
+| <img src="docs/screenshots/10-experts.png" alt="Experts Knowledge Base & Local RAG" width="100%" /> | <img src="docs/screenshots/11-tasks.png" alt="Tasks Kanban Board" width="100%" /> |
+
+| 📈 项目进度（里程碑与关联任务自动汇总） | 📐 方法论与工作流 SOP（可勾选模板沉淀） |
+| :---: | :---: |
+| <img src="docs/screenshots/12-projects.png" alt="Project Progress & Milestones" width="100%" /> | <img src="docs/screenshots/13-workflows.png" alt="Methodologies & Workflows SOP" width="100%" /> |
+
+</details>
+
+### 本机工作台：软件管理 & 全局命令面板 (`⌘K`)
+
+| 📦 软件管理（AI 智能分类与一键启动） | ⌘ 全局命令面板（跨模块毫秒级检索直达） |
+| :---: | :---: |
+| <img src="docs/screenshots/09-software.png" alt="Software Manager" width="100%" /> | <img src="docs/screenshots/14-command-palette.png" alt="Global Command Palette" width="100%" /> |
 
 ---
 
