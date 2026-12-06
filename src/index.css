@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/*
+ * HeroUI v3 Official Default Theme is the single source of truth.
+ * Stillwater Deck semantic aliases map directly onto HeroUI's native light/dark tokens
+ * so all 24 modules share HeroUI's exact palette, surfaces, shadows, and accent.
+ */
+:root,
+.light,
+.default,
+[data-theme="light"],
+[data-theme="default"],
+.dark,
+[data-theme="dark"] {
+  --tooltip-delay: 260ms;
+  --tooltip-close-delay: 100ms;
+
+  /* Stillwater Deck legacy aliases -> native HeroUI v3 semantic tokens */
+  --bg-canvas: var(--background);
+  --bg-surface: var(--surface);
+  --bg-subtle: var(--surface-secondary);
+  --bg-hover: var(--surface-hover);
+  --border-default: var(--border);
+  --border-strong: var(--border-secondary);
+  --text-primary: var(--foreground);
+  --text-secondary: color-mix(in oklab, var(--foreground) 78%, var(--muted) 22%);
+  --text-muted: var(--muted);
+  --accent-border: color-mix(in oklab, var(--accent) 28%, transparent);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--background);
+    color: var(--foreground);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars with comfortable minimum thumb height for long articles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-secondary);
+  border-radius: 999px;
+  min-height: 44px;
+  min-width: 44px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}

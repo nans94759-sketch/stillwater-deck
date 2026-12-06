@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-server/
+data/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+*.dmg
+public/expert-slides/
+docs/screenshots/.tmp/
+src-tauri/target/
+src-tauri/binaries/
+src-tauri/resources/

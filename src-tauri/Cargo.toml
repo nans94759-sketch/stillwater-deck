@@ -1,0 +1,28 @@
+[package]
+name = "stillwater-deck"
+version = "1.0.0"
+description = "止水台 · Stillwater Deck — 本地优先的个人数字工作台"
+authors = ["Stillwater Deck"]
+edition = "2021"
+
+[lib]
+name = "stillwater_deck_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = "thin"
+
+[profile.release.build-override]
+opt-level = 0
+strip = false
